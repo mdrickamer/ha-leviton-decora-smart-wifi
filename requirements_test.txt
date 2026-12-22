@@ -1,3 +1,7 @@
 pytest-homeassistant-custom-component==0.13.375
+# habluetooth 10.0.0 removed util.recover_adapter. The pinned test plugin
+# still patches that name in mock_bluetooth_adapters, and 9.0.0 is the last
+# release that provides it (the version installed by the last green CI run).
+habluetooth==9.0.0
 pypng==0.20220715.0
 PyQRCode==1.2.1
